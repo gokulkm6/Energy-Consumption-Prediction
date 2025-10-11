@@ -1,7 +1,7 @@
 # ⚡ Energy Consumption Prediction
 
 An end-to-end **Streamlit application** for predicting building energy consumption and generating **AI-driven energy optimization suggestions**.  
-It integrates **machine learning**, **data visualization**, and **Gmail SMTP (OAuth2)** for email delivery of insights.
+It integrates **machine learning**, **data visualization**, and **Gmail SMTP** for email delivery of insights.
 
 ---
 
@@ -16,7 +16,7 @@ It integrates **machine learning**, **data visualization**, and **Gmail SMTP (OA
   - Average Temperature  
   - Day of Week  
 - 🔹 Dynamic energy-saving suggestions generated from model context.  
-- 🔹 Send prediction reports and recommendations via **email** (supports both password and OAuth2).  
+- 🔹 Send prediction reports and recommendations via **email** .  
 - 🔹 Streamlit-based **interactive web interface**.  
 - 🔹 Modular and production-ready Python structure.
 
@@ -43,7 +43,7 @@ energy-consumption-predictor/
 
 ```bash
 git clone <repository-url>
-cd energy-consumption-predictor
+cd energy-consumption-prediction
 ```
 
 ### 2️⃣ Install dependencies
