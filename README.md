@@ -5,7 +5,7 @@ It integrates **machine learning**, **data visualization**, and **Gmail SMTP** f
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
 - 🔹 Predict energy consumption using a **Linear Regression model** trained on real-world energy data.  
 - 🔹 Input parameters:  
@@ -22,14 +22,13 @@ It integrates **machine learning**, **data visualization**, and **Gmail SMTP** f
 
 ---
 
-## 🧠 Project Architecture
+##  Project Architecture
 
 ```
-energy-consumption-predictor/
+energy-consumption-prediction/
 │
 ├── app.py                  # Streamlit app (frontend + backend integration)
 ├── energy.py               # Model training and persistence
-├── best_energy_model.pkl   # Trained Linear Regression model
 ├── train_energy_data.csv   # Training dataset
 ├── test_energy_data.csv    # Testing dataset
 └── README.md               # Project documentation
@@ -107,7 +106,7 @@ Each suggestion is context-aware, factoring in building type, occupancy, and cli
 | `best_energy_model.pkl` missing | Run `python energy.py` to retrain the model |
 | Email not sending | Verify credentials |
 | “Bad Credentials” | Check Google account security settings |
-| Import errors | Reinstall dependencies or recreate the virtual environment |
+| Import errors | Reinstall dependencies |
 
 ---
 
