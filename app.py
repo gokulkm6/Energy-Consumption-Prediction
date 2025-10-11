@@ -85,8 +85,8 @@ if st.button(" Predict Energy Consumption"):
         st.error("Please enter both name and email.")
     else:
         try:
-            sender_email = "teststreamlit546@gmail.com"
-            sender_password = "osgm qajv qens ffox"
+            sender_email = "#email"
+            sender_password = "#your password "
 
             message = MIMEMultipart()
             message["From"] = sender_email
